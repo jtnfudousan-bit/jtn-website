@@ -1,186 +1,193 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><title>JTN不動産 | あなたのための不動産探し</title><meta name="description" content="東京都大田区の株式会社JTN不動産。賃貸・売買・投資用物件の探索、不動産調査・価格査定、土地活用・相続などの資産有効活用をご相談いただけます。"><style>*{box-sizing:border-box;min-width:0}
 :root{
-  --bg:#ffffff;      /* 地の白 */
-  --ink:#0d2c30;     /* 本文の文字 */
-  --sub:#48666a;     /* 補足の文字 */
-  --main:#007c82;    /* 青緑（主役の色） */
-  --deep:#00585c;    /* 濃い青緑 */
-  --link:#00686d;    /* リンク */
-  --sand:#f8efdc;    /* 砂の色 */
-  --hot:#ff6a4a;     /* 目立たせるボタン */
-  --line:#c5d8d8;    /* 細い線 */
+  --navy:#0a1f3a;    /* 深い紺（主役の色） */
+  --navy2:#173454;   /* 紺のボタンに触れたとき */
+  --ink:#14243a;     /* 本文の文字 */
+  --sub:#52606f;     /* 補足の文字 */
+  --link:#1c4a73;    /* リンク */
+  --sand:#f3eee3;    /* 砂の色 */
+  --gold:#d8c49a;    /* 紺の上の細い線と小さな文字 */
+  --line:#d3d6d9;    /* 細い線 */
+  --serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
+  --side:max(6vw,22px,calc(50vw - 580px));
+  --head:80px;
 }
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere}
-h1,h2,h3,h4{font-weight:700;line-height:1.4;margin:0;text-wrap:balance;word-break:auto-phrase}
-h2{font-size:clamp(25px,3.4vw,42px)}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head)}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.9 "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.5;letter-spacing:.04em;margin:0;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:clamp(25px,2.9vw,38px)}
 p{margin:0}
 a{color:var(--link)}
 small,.muted{color:var(--sub);font-size:14px}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
 [hidden]{display:none!important}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #2f86c9;outline-offset:3px}
 
 /* 共通の部品 */
-section{scroll-margin-top:0}
-.jtn-in{max-width:1240px;margin:0 auto;padding:clamp(52px,7vw,104px) max(5vw,20px)}
+.jtn-in{padding:clamp(68px,9vw,136px) var(--side)}
 .jtn-sand{background:var(--sand)}
-.jtn-lead{color:var(--sub);margin-top:14px;max-width:38em}
-.jtn-btn,button{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:8px 28px;border:1px solid var(--main);border-radius:99px;background:var(--main);color:#fff;font:inherit;font-weight:500;text-decoration:none;cursor:pointer}
-.jtn-btn:hover,button:hover{background:var(--deep);border-color:var(--deep)}
-.jtn-btn.hot{background:var(--hot);border-color:var(--hot);color:var(--ink)}
-.jtn-btn.hot:hover{background:#ff8468;border-color:#ff8468}
-.jtn-btn.line{background:transparent;color:inherit;border-color:currentColor}
-.jtn-btn.line:hover{background:rgba(0,88,92,.12)}
-button:disabled{opacity:.45;cursor:not-allowed}
-.jtn-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-input,select,textarea{width:100%;min-height:50px;padding:0 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #7f9a9c;border-radius:12px}
-input[type=checkbox]{width:22px;height:22px;min-height:0;vertical-align:-5px;margin:0 6px 0 0;accent-color:var(--main)}
+.jtn-lead{color:var(--sub);margin-top:18px;max-width:36em}
+.jtn-btn,button{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:8px 34px;border:1px solid var(--navy);border-radius:0;background:var(--navy);color:#fff;font:inherit;font-size:15px;letter-spacing:.04em;text-decoration:none;cursor:pointer;transition:background .25s,color .25s}
+.jtn-btn:hover,button:hover{background:var(--navy2)}
+.jtn-btn.light{background:#fff;border-color:#fff;color:var(--navy)}
+.jtn-btn.light:hover{background:var(--sand)}
+.jtn-btn.line{background:transparent;border-color:currentColor;color:inherit}
+.jtn-btn.line:hover{background:rgba(255,255,255,.16)}
+button:disabled{opacity:.4;cursor:not-allowed}
+.jtn-acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+input,select,textarea{width:100%;min-height:52px;padding:0 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #8793a1;border-radius:0}
+input[type=checkbox]{width:22px;height:22px;min-height:0;vertical-align:-5px;margin:0 6px 0 0;accent-color:var(--navy)}
 
-/* 上の帯 */
-header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
-.jtn-head{display:flex;align-items:center;gap:22px;min-height:72px;padding:0 max(3vw,20px)}
-.jtn-logo{font-weight:700;font-size:21px;line-height:1.4;text-decoration:none;color:var(--ink);white-space:nowrap}
-.jtn-logo small{display:block;font-size:13px;font-weight:400;line-height:1.3}
-header nav{display:flex;gap:22px;margin-left:auto}
-header nav a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:var(--ink);text-decoration:none;white-space:nowrap}
-header nav a:hover{color:var(--link);text-decoration:underline;text-underline-offset:6px}
-.jtn-tel{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-size:18px;text-decoration:none;white-space:nowrap}
+/* 上の帯：最初は写真の上で透明、下へ動かすと紺になる（対応しない端末では最初から紺） */
+header{position:sticky;top:0;z-index:10;height:var(--head);background:var(--navy);color:#fff}
+@supports(animation-timeline:scroll()){
+  header{animation:jtn-head linear both;animation-timeline:scroll();animation-range:0 320px}
+  @keyframes jtn-head{from{background:transparent}to{background:var(--navy)}}
+}
+.jtn-head{display:flex;align-items:center;gap:30px;height:100%;padding:0 max(3.2vw,22px)}
+.jtn-logo{font:500 22px/1.3 var(--serif);letter-spacing:.06em;color:#fff;text-decoration:none;white-space:nowrap}
+.jtn-logo small{display:block;font:400 12px/1.4 "Noto Sans JP",sans-serif;color:inherit}
+header nav{display:flex;gap:28px;margin-left:auto}
+header nav a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:#fff;text-decoration:none;white-space:nowrap}
+header nav a:hover{text-decoration:underline;text-underline-offset:8px}
+.jtn-tel{display:inline-flex;align-items:center;min-height:44px;font-size:17px;color:#fff;text-decoration:none;white-space:nowrap}
 .jtn-tel .sp{display:none}
 
-/* トップ */
-.jtn-hero{position:relative;display:flex;align-items:flex-end;min-height:min(700px,max(560px,54vw));background:#1c8fa0 url("https://raw.githubusercontent.com/jtnfudousan-bit/jtn-website/main/images/hero.jpg") 50% 45%/cover no-repeat;background-image:url("https://raw.githubusercontent.com/jtnfudousan-bit/jtn-website/main/images/hero.jpg"),url("images/hero.jpg")}
-.jtn-panel{background:var(--main);color:#fff;padding:40px max(5vw,20px) 104px max(5vw,20px,calc(50vw - 620px + 5vw));border-radius:0 60px 0 0}
-.jtn-hero h1{font-size:clamp(25px,4.2vw,52px);line-height:1.3}
+/* トップ：海を画面いっぱいに */
+.jtn-hero{display:flex;align-items:flex-end;margin-top:calc(-1*var(--head));min-height:min(100vh,920px);min-height:min(100svh,920px);padding:calc(var(--head) + 40px) var(--side) clamp(64px,9vh,104px);color:#fff;background:linear-gradient(180deg,rgba(10,31,58,.62),rgba(10,31,58,0) 190px),linear-gradient(90deg,rgba(10,31,58,.7),rgba(10,31,58,.22) 62%,rgba(10,31,58,.05)),#0d5f70 url("https://raw.githubusercontent.com/jtnfudousan-bit/jtn-website/main/images/hero-wave.jpg") 20% 90%/max(118vw,150vh) auto no-repeat}
+.jtn-hero h1{font-size:clamp(25px,4.3vw,58px);line-height:1.6;letter-spacing:.06em}
 .jtn-hero h1 span{display:block;white-space:nowrap}
-.jtn-hero p{margin-top:18px;font-size:17px;max-width:26em}
+.jtn-hero p{margin-top:20px;font-size:17px}
 
-/* 目的から探す */
-.jtn-order .jtn-in{padding-top:0}
-.jtn-order h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.jtn-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:-64px;position:relative}
-.jtn-card{display:flex;flex-direction:column;gap:8px;min-height:176px;padding:26px 20px;border-radius:20px;background:var(--sand);color:var(--sub);font-size:14px;text-decoration:none;scroll-margin-top:90px}
-.jtn-card b{font-size:18px;line-height:1.5;color:var(--ink);word-break:auto-phrase}
-.jtn-card-link{margin-top:auto;color:var(--link);font-weight:500}
-.jtn-card:hover{background:var(--main)}
-.jtn-card:hover,.jtn-card:hover b,.jtn-card:hover .jtn-card-link{color:#fff}
-.jtn-order .jtn-lead{margin-top:26px}
-.jtn-order .muted{margin-top:4px}
+/* 目的から探す：箱を使わず、線で区切った一覧に */
+.jtn-purpose{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:44px 7vw}
+.jtn-cards{border-top:1px solid var(--navy)}
+.jtn-card{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 24px;padding:24px 4px;border-bottom:1px solid var(--line);color:var(--sub);font-size:14px;text-decoration:none;transition:background .25s,padding .25s}
+.jtn-card b{grid-column:1;font:500 clamp(19px,1.9vw,24px)/1.5 var(--serif);letter-spacing:.04em;color:var(--navy);word-break:auto-phrase}
+.jtn-card>span:not(.jtn-card-link){grid-column:1}
+.jtn-card-link{grid-column:2;grid-row:1/3;color:var(--link)}
+.jtn-card:hover{background:var(--sand);padding-inline:20px}
+.jtn-card:hover .jtn-card-link{text-decoration:underline;text-underline-offset:6px}
 
 /* 希望条件の入力 */
-#wizard{margin-top:32px;padding:clamp(22px,4vw,44px);border:2px solid var(--main);border-radius:28px;background:#fff;scroll-margin-top:100px}
-#order #wizard h2{position:static;width:auto;height:auto;overflow:visible;clip-path:none;font-size:26px}
+#wizard{margin-top:56px;padding:clamp(24px,4.4vw,56px);background:var(--sand);border-top:2px solid var(--navy);scroll-margin-top:calc(var(--head) + 16px)}
+#wizard h2{font-size:27px}
 #wizard form,#review{max-width:680px}
-#wizard label{display:block;margin:16px 0 6px;font-weight:500}
+#wizard label{display:block;margin:18px 0 6px;font-weight:500}
 #wizard label input:not([type=checkbox]){margin-top:6px}
 #wizard p{margin-top:14px}
-#wizard button{margin:8px 6px 0 0}
+#wizard button{margin:8px 8px 0 0}
 #wizard #progress{color:var(--sub);margin-top:4px}
-#wizard #back,#wizard #copy,#wizard #edit{background:#fff;color:var(--link)}
-#wizard #back:hover,#wizard #copy:hover,#wizard #edit:hover{background:var(--sand)}
-#wizard #request button{background:var(--hot);border-color:var(--hot);color:var(--ink)}
-#wizard pre{margin:14px 0;padding:18px 20px;border-radius:16px;background:var(--sand)}
+#wizard #back,#wizard #copy,#wizard #edit{background:transparent;color:var(--navy)}
+#wizard #back:hover,#wizard #copy:hover,#wizard #edit:hover{background:#fff}
+#wizard pre{margin:14px 0;padding:20px 22px;background:#fff}
 #wizard #status{font-weight:700}
 #wizard #status:empty{display:none}
 
+/* 海と東京の写真 */
+.jtn-city{display:block;width:100%;height:clamp(230px,34vw,560px);object-fit:cover;object-position:50% 60%}
+
 /* 投資収支診断 */
-.jtn-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px 6vw;align-items:center}
-.jtn-box{background:var(--main);color:#fff;padding:clamp(24px,3.6vw,46px);border-radius:32px}
-.jtn-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:12px}
+.jtn-calc{background:var(--navy);color:#fff}
+.jtn-calc .jtn-lead,.jtn-calc small{color:#c9d2dc}
+.jtn-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px 8vw;align-items:center}
+.jtn-split small{display:block;margin-top:16px}
+.jtn-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.28)}
 .jtn-row label{font-size:15px}
-.jtn-row input{width:8em;flex:none;text-align:right;font-size:18px;border-color:#fff}
-.jtn-result{border-top:1px solid #ffffff90;margin-top:22px;padding-top:18px;font-weight:700;font-size:clamp(23px,2.6vw,32px);line-height:1.5;max-width:11.5em;word-break:keep-all}
-.jtn-split small{display:block;margin-top:14px}
+.jtn-row input{width:7.5em;flex:none;text-align:right;font:500 24px var(--serif);color:#fff;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5)}
+.jtn-result{margin-top:30px;font:500 clamp(23px,2.7vw,34px)/1.7 var(--serif);color:var(--gold);max-width:11.5em;word-break:keep-all}
 
 /* 不動産調査 */
-.jtn-research{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin-top:40px}
-.jtn-research div{border-top:3px solid var(--main);padding-top:16px}
-.jtn-research b{display:block;font-size:18px}
-.jtn-research span{display:block;margin-top:4px;font-size:14px;color:var(--sub)}
-.jtn-fee{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;margin-top:44px}
-.jtn-fee h3{font-size:15px;font-weight:500;color:var(--sub)}
-.jtn-fee .amount{font-weight:700;font-size:clamp(30px,4.2vw,52px);line-height:1.3}
+.jtn-research{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:56px;border-block:1px solid var(--line)}
+.jtn-research div{padding:28px 18px 30px}
+.jtn-research div+div{border-left:1px solid var(--line)}
+.jtn-research div:first-child{padding-left:0}
+.jtn-research b{display:block;font:500 19px/1.6 var(--serif);color:var(--navy)}
+.jtn-research span{display:block;margin-top:6px;font-size:14px;line-height:1.8;color:var(--sub);word-break:auto-phrase}
+.jtn-fee{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:26px;margin-top:52px}
+.jtn-fee h3{font:400 15px/1.8 "Noto Sans JP",sans-serif;color:var(--sub)}
+.jtn-fee .amount{font:500 clamp(31px,4.1vw,52px)/1.4 var(--serif);color:var(--navy)}
 
 /* 市況 */
-.jtn-news{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:32px 6vw}
-.jtn-news article{border-top:1px solid var(--line);padding:22px 0 26px}
-.jtn-news article h3{font-size:clamp(19px,2vw,25px);margin:4px 0 8px}
-.jtn-news summary{display:list-item;width:fit-content;padding:9px 0;color:var(--link);font-weight:700;cursor:pointer}
-.jtn-news h4{margin-top:18px;font-size:17px;color:var(--link)}
+.jtn-news{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:40px 7vw}
+.jtn-news article{border-top:1px solid #c9c0ab;padding:26px 0 30px}
+.jtn-news article h3{font-size:clamp(19px,1.9vw,25px);margin:6px 0 10px}
+.jtn-news summary{display:list-item;width:fit-content;padding:9px 0;color:var(--link);cursor:pointer}
+.jtn-news h4{margin-top:20px;font-size:18px;color:var(--navy)}
 .jtn-news details p{margin-top:6px}
 .jtn-news details small{display:block;margin-top:14px}
 #market-note:empty{display:none}
 
 /* 担当者・企業情報 */
-.jtn-staff{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:32px 0 24px}
-.jtn-person{background:var(--sand);border-radius:24px;padding:28px clamp(22px,3vw,36px)}
-.jtn-person b{display:block;font-size:27px;line-height:1.5;margin:2px 0 8px}
-.jtn-person a{display:inline-flex;align-items:center;min-height:44px}
-.jtn-staff-tel a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
-.jtn-co{display:grid;grid-template-columns:9em minmax(0,1fr);margin:32px 0 0;border-top:1px solid var(--line);font-size:15px}
-.jtn-co dt,.jtn-co dd{margin:0;padding:15px 0;border-bottom:1px solid var(--line)}
-.jtn-co dt{color:var(--sub)}
 .jtn-people .jtn-in{padding-bottom:0}
-.jtn-privacy .jtn-in{padding-block:44px}
-.jtn-privacy h2{font-size:21px}
-.jtn-privacy p{margin-top:10px;color:var(--sub);font-size:15px;max-width:52em}
+.jtn-staff{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 7vw;margin:44px 0 28px}
+.jtn-person{border-top:1px solid var(--navy);padding:28px 0}
+.jtn-person b{display:block;font:500 31px/1.6 var(--serif);letter-spacing:.08em;color:var(--navy);margin:2px 0 10px}
+.jtn-person a,.jtn-staff-tel a{display:inline-flex;align-items:center;min-height:44px}
+.jtn-co{display:grid;grid-template-columns:10em minmax(0,1fr);margin:40px 0 0;border-top:1px solid var(--line);font-size:15px}
+.jtn-co dt,.jtn-co dd{margin:0;padding:18px 0;border-bottom:1px solid var(--line)}
+.jtn-co dt{color:var(--sub)}
+.jtn-privacy .jtn-in{padding-block:56px}
+.jtn-privacy h2{font-size:20px}
+.jtn-privacy p{margin-top:12px;color:var(--sub);font-size:15px;max-width:54em}
 
 /* 最後の相談とフッター */
-.jtn-cta{color:#fff;background:linear-gradient(rgba(0,88,92,.82),rgba(0,88,92,.82)),url("https://raw.githubusercontent.com/jtnfudousan-bit/jtn-website/main/images/hero.jpg") 20% 62%/cover,var(--deep)}
-.jtn-cta p{margin-top:14px;max-width:36em}
-.jtn-cta .jtn-btn.line:hover{background:rgba(255,255,255,.16)}
-footer{background:var(--ink);color:#c4d3d8;font-size:14px;padding:34px max(5vw,20px,calc(50vw - 620px + 5vw))}
-footer strong{display:block;color:#fff;font-size:17px}
+.jtn-cta{color:#fff;background:linear-gradient(90deg,rgba(10,31,58,.8),rgba(10,31,58,.35)),var(--navy) url("https://raw.githubusercontent.com/jtnfudousan-bit/jtn-website/main/images/hero.jpg") 0% 30%/max(150vw,1100px) auto}
+.jtn-cta p{margin-top:18px;max-width:34em}
+footer{background:var(--navy);color:#c3ccd6;font-size:14px;padding:52px var(--side)}
+footer strong{display:block;margin-bottom:8px;color:#fff;font:500 19px var(--serif);letter-spacing:.06em}
 
 /* 画面が狭いとき */
 @media(max-width:1100px){
-  html{scroll-padding-top:124px}
-  .jtn-head{flex-wrap:wrap;gap:0 12px;padding-top:10px}
-  .jtn-tel{margin-left:auto;padding:0 20px;border-radius:99px;background:var(--main);color:#fff;font-size:15px}
+  :root{--head:112px}
+  .jtn-head{flex-wrap:wrap;gap:0 12px;align-content:center}
+  .jtn-tel{margin-left:auto;padding:0 20px;border:1px solid #fff;font-size:14px}
   .jtn-tel .sp{display:inline}.jtn-tel .pc{display:none}
-  header nav{order:3;flex-basis:100%;margin:4px 0 0;gap:20px;overflow-x:auto;scrollbar-width:none}
+  header nav{order:3;flex-basis:100%;margin:0;gap:22px;overflow-x:auto;scrollbar-width:none}
   header nav a{flex:none}
-  #wizard{scroll-margin-top:134px}
 }
 @media(max-width:900px){
-  .jtn-cards{grid-template-columns:minmax(0,1fr);margin-top:-56px}
-  .jtn-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;min-height:0;padding:16px 20px}
-  .jtn-card b{grid-column:1;grid-row:1;font-size:17px}
-  .jtn-card-link{grid-column:2;grid-row:1/3;margin:auto 0}
-  .jtn-card>span:not(.jtn-card-link){grid-column:1;grid-row:2}
-  .jtn-split,.jtn-news{grid-template-columns:minmax(0,1fr)}
-  .jtn-research{grid-template-columns:minmax(0,1fr);gap:0}
-  .jtn-research div{display:grid;grid-template-columns:9.4em minmax(0,1fr);gap:8px;align-items:center;border-top:1px solid #d5cbb4;padding:14px 0}
+  .jtn-purpose,.jtn-split,.jtn-news{grid-template-columns:minmax(0,1fr)}
+  .jtn-research{grid-template-columns:minmax(0,1fr)}
+  .jtn-research div,.jtn-research div:first-child{display:grid;grid-template-columns:9.4em minmax(0,1fr);gap:10px;align-items:center;padding:16px 0}
+  .jtn-research div+div{border-left:0;border-top:1px solid var(--line)}
   .jtn-research b{font-size:17px}.jtn-research span{margin:0}
 }
 @media(max-width:700px){
-  .jtn-hero{min-height:660px;background-position:62% -70px;background-size:auto 430px;background-color:var(--main)}
-  .jtn-panel{width:100%;padding:34px 20px 92px;border-radius:0 48px 0 0}
-  .jtn-hero h1{font-size:clamp(23px,6.8vw,44px)}
+  .jtn-hero{min-height:min(100vh,760px);min-height:min(100svh,760px);padding-bottom:52px;background-position:0 0,0 0,22% 100%;background-size:auto,auto,auto 128%}
+  .jtn-hero h1{font-size:clamp(22px,6.7vw,44px);letter-spacing:.02em}
+  .jtn-hero p{font-size:15px}
+  .jtn-acts{gap:12px;margin-top:28px}
+  .jtn-acts .jtn-btn{width:100%}
+  .jtn-card{padding:20px 0}
   .jtn-staff{grid-template-columns:minmax(0,1fr)}
-  .jtn-fee .jtn-btn,.jtn-cta .jtn-btn{padding:8px 16px;font-size:15px;white-space:nowrap}
-  .jtn-co{grid-template-columns:5.5em minmax(0,1fr)}
+  .jtn-fee .jtn-btn{width:100%}
+  .jtn-fee .jtn-btn,.jtn-cta .jtn-btn{padding:8px 10px;white-space:nowrap}
+  .jtn-co{grid-template-columns:6.4em minmax(0,1fr)}
+  .jtn-cta{background-image:linear-gradient(rgba(10,31,58,.74),rgba(10,31,58,.74)),url("https://raw.githubusercontent.com/jtnfudousan-bit/jtn-website/main/images/hero.jpg");background-position:0 0,0% 60%}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style></head><body>
 <header>
 <div class="jtn-head"><a class="jtn-logo" href="#">JTN不動産<small>JTN REAL ESTATE</small></a>
 <nav aria-label="メニュー"><a href="#order">物件を探す</a><a href="#news">市況ニュース</a><a href="#tools">投資収支診断</a><a href="#research">不動産調査</a><a href="#staff">担当者紹介</a><a href="#company">企業情報</a></nav>
 <a class="jtn-tel" href="tel:0357443535" aria-label="電話 03-5744-3535"><span class="pc">03-5744-3535</span><span class="sp">電話する</span></a></div></header>
 <main>
-<div class="jtn-hero"><div class="jtn-panel">
+<div class="jtn-hero"><div>
 <h1><span>あなたに合った不動産を、</span><span>あなたのために。</span></h1>
-<p>希望条件を選ぶだけ。不動産のプロがあなたの物件探しをお手伝いします。</p>
-<div class="jtn-acts"><a class="jtn-btn hot" href="#order">物件を探す</a><a class="jtn-btn line" href="#order">資産活用を相談する</a></div></div></div>
+<p>物件探しから、資産活用・相続のご相談まで。</p>
+<div class="jtn-acts"><a class="jtn-btn light" href="#order">資産活用を相談する</a><a class="jtn-btn line" href="#order">物件を探す</a></div></div></div>
 <section id="order" class="jtn-order"><div class="jtn-in">
-<h2>あなたの目的から探す</h2>
-<div class="jtn-cards" id="tiles"><a class="jtn-card" data-kind="0" href="mailto:tanabe@jtn-fudousan.com?subject=%E8%B3%83%E8%B2%B8%E7%89%A9%E4%BB%B6%E3%82%92%E6%8E%A2%E3%81%99"><b>賃貸物件を探す</b><span>家賃・駅近・ペット</span><span class="jtn-card-link">条件を入力</span></a><a class="jtn-card" data-kind="1" href="mailto:tanabe@jtn-fudousan.com?subject=%E5%A3%B2%E8%B2%B7%E7%89%A9%E4%BB%B6%E3%82%92%E6%8E%A2%E3%81%99"><b>売買物件を探す</b><span>戸建・マンション・土地</span><span class="jtn-card-link">条件を入力</span></a><a class="jtn-card" data-kind="2" href="mailto:tanabe@jtn-fudousan.com?subject=%E6%8A%95%E8%B3%87%E7%94%A8%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E6%8E%A2%E3%81%99"><b>投資用マンションを探す</b><span>区分所有・利回り</span><span class="jtn-card-link">条件を入力</span></a><a class="jtn-card" data-kind="3" href="mailto:tanabe@jtn-fudousan.com?subject=%E6%8A%95%E8%B3%87%E7%94%A8%E4%B8%80%E6%A3%9F%E5%8F%8E%E7%9B%8A%E3%82%92%E6%8E%A2%E3%81%99"><b>投資用一棟収益を探す</b><span>一棟マンション・アパート</span><span class="jtn-card-link">条件を入力</span></a><a class="jtn-card" data-kind="4" href="mailto:tanabe@jtn-fudousan.com?subject=%E8%B3%87%E7%94%A3%E6%9C%89%E5%8A%B9%E6%B4%BB%E7%94%A8%E3%83%BB%E7%9B%B8%E7%B6%9A%E7%9B%B8%E8%AB%87"><b>資産有効活用・相続相談</b><span>土地活用・資産組替え</span><span class="jtn-card-link">条件を入力</span></a></div>
+<div class="jtn-purpose"><div><h2>あなたの目的から探す</h2>
 <p class="jtn-lead">賃貸・売買・投資用物件から、土地活用や相続のご相談まで。目的を選ぶと、希望条件の入力へ進みます。</p>
-<div id="wizard"></div></div></section>
-<section id="tools" class="jtn-sand"><div class="jtn-in jtn-split">
+</div>
+<div class="jtn-cards" id="tiles"><a class="jtn-card" data-kind="4" href="mailto:tanabe@jtn-fudousan.com?subject=%E8%B3%87%E7%94%A3%E6%9C%89%E5%8A%B9%E6%B4%BB%E7%94%A8%E3%83%BB%E7%9B%B8%E7%B6%9A%E7%9B%B8%E8%AB%87"><b>資産有効活用・相続相談</b><span>土地活用・資産組替え</span><span class="jtn-card-link">条件を入力</span></a><a class="jtn-card" data-kind="3" href="mailto:tanabe@jtn-fudousan.com?subject=%E6%8A%95%E8%B3%87%E7%94%A8%E4%B8%80%E6%A3%9F%E5%8F%8E%E7%9B%8A%E3%82%92%E6%8E%A2%E3%81%99"><b>投資用一棟収益を探す</b><span>一棟マンション・アパート</span><span class="jtn-card-link">条件を入力</span></a><a class="jtn-card" data-kind="2" href="mailto:tanabe@jtn-fudousan.com?subject=%E6%8A%95%E8%B3%87%E7%94%A8%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E6%8E%A2%E3%81%99"><b>投資用マンションを探す</b><span>区分所有・利回り</span><span class="jtn-card-link">条件を入力</span></a><a class="jtn-card" data-kind="1" href="mailto:tanabe@jtn-fudousan.com?subject=%E5%A3%B2%E8%B2%B7%E7%89%A9%E4%BB%B6%E3%82%92%E6%8E%A2%E3%81%99"><b>売買物件を探す</b><span>戸建・マンション・土地</span><span class="jtn-card-link">条件を入力</span></a><a class="jtn-card" data-kind="0" href="mailto:tanabe@jtn-fudousan.com?subject=%E8%B3%83%E8%B2%B8%E7%89%A9%E4%BB%B6%E3%82%92%E6%8E%A2%E3%81%99"><b>賃貸物件を探す</b><span>家賃・駅近・ペット</span><span class="jtn-card-link">条件を入力</span></a></div>
+</div><div id="wizard"></div></div></section>
+<img class="jtn-city" src="images/tokyo-bay.jpg" alt="海の向こうに見える東京の高層住宅" width="2400" height="800" loading="lazy">
+<section id="tools" class="jtn-calc"><div class="jtn-in jtn-split">
 <div><h2>無料投資収支診断</h2>
 <p class="jtn-lead">購入価格と賃料、年間経費を入れると、利回りの目安がすぐに分かります。</p><small>空室・借入・取得費・税金等を別途考慮してください。簡易試算です。</small></div>
-<div class="jtn-box">
+<div>
 <div class="jtn-row"><label for="price">購入価格（万円）</label><input id="price" type="number" min="1" value="2000"></div>
 <div class="jtn-row"><label for="rent">月額賃料（万円）</label><input id="rent" type="number" min="0" value="10"></div>
 <div class="jtn-row"><label for="cost">年間経費（万円）</label><input id="cost" type="number" min="0" value="30"></div>
@@ -237,7 +244,7 @@ footer strong{display:block;color:#fff;font-size:17px}
 <section class="jtn-cta"><div class="jtn-in">
 <h2>物件探し・資産活用のご相談</h2>
 <p>ご希望の条件をお聞かせください。不動産のプロが、あなたに合った物件と活用方法をご提案します。</p>
-<div class="jtn-acts"><a class="jtn-btn hot" href="#order">希望条件を入力する</a><a class="jtn-btn line" href="tel:0357443535">電話で相談する　03-5744-3535</a></div></div></section>
+<div class="jtn-acts"><a class="jtn-btn light" href="#order">希望条件を入力する</a><a class="jtn-btn line" href="tel:0357443535">電話で相談する　03-5744-3535</a></div></div></section>
 <section id="privacy" class="jtn-privacy"><div class="jtn-in">
 <h2>個人情報の取扱い</h2>
 <p>依頼時に取得する氏名・連絡先・希望条件は、物件探索、相談対応および関連する連絡に使用します。法令に基づく場合等を除き、本人の同意なく第三者に提供しません。開示・訂正・削除等のご相談はJTN不動産までご連絡ください。</p></div></section></main>
